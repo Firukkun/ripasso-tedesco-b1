@@ -1,0 +1,7 @@
+{
+  "name": "deutsch-b1-bild-tutor",
+  "description": "Tutor di tedesco per studenti italiani livello B1",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
